@@ -10,6 +10,7 @@
     * peridot-cradle-android/: ゲームコアをビルドするためのフォルダ
       * src/lib.rs: peridot-cradle-android本体 主に接合/コントロールコード
       * build-android.ps1: Android向けビルドスクリプト(ゲームコアのみ)
+  * assets/: アセットデータ(デフォルトのアセットローダ参照先/apkに封入される)
 
 ## Build Your own App for Peridot the ...
 
