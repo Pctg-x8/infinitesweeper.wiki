@@ -1,1 +1,1 @@
-Welcome to the infinitesweeper wiki!
+無限にマインスイーパーがしたい
