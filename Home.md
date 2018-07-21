@@ -1,6 +1,6 @@
-## Peridot Engine 暫定ドキュメント
+# Peridot Engine 暫定ドキュメント
 
-### プロジェクトフォルダ構成
+## プロジェクトフォルダ構成
 
 * /: ルートフォルダ
   * src/: ゲームコード本体
@@ -11,5 +11,6 @@
       * src/lib.rs: peridot-cradle-android本体 主に接合/コントロールコード
       * build-android.ps1: Android向けビルドスクリプト(ゲームコアのみ)
 
-[PC/Linux向けにビルドがしたい！](PC-Linux向けビルド手順)  
-[Android向けにビルドがしたい！](Android向けビルド手順)
+## Build Your own App for Peridot the ...
+
+[PC/Linux](PC-Linux向けビルド手順) | [Android](Android向けビルド手順)
