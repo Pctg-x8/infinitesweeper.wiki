@@ -1,5 +1,5 @@
 * [Home](Peridot-Engine暫定ドキュメント)
-* [Shaderbuild](wiki/Peridot-Engine:Shaderbuild)
+* [Shaderbuild](/Pctg-x8/infinitesweeper/wiki/Peridot-Engine:Shaderbuild)
 
 #### Build...
 
