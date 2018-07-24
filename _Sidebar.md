@@ -1,5 +1,5 @@
 * [Home](Peridot-Engine暫定ドキュメント)
-* [Shaderbuild](Peridot-Engine-Shaderbuild)
+* [Shaderbuild](Peridot-Engine:Shaderbuild)
 
 #### Build...
 
