@@ -9,7 +9,7 @@
 
 トライ&エラーをする場合はいちいちcdして行ったり来たりがめんどいので
 
-```
+```powershell
 cd peridot-shaderbuild; cargo build --release; cd ..
 ./shaderbuild.ps1 ...
 ```
@@ -20,7 +20,7 @@ cd peridot-shaderbuild; cargo build --release; cd ..
 
 アセットとして組成可能なので
 
-```
+```rust
 engine.load::<peridot_vertex_processing_pack::PvpContainer>("path.to.asset")
 ```
 
