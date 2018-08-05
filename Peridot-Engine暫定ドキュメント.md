@@ -14,4 +14,4 @@
 
 ## Build Your own App for Peridot the ...
 
-[PC/Linux](PC-Linux向けビルド手順) | [Android](Android向けビルド手順)
+[PC/Windows](Windows向けビルド手順) | [Android](Android向けビルド手順)
