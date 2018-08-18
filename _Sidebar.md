@@ -8,4 +8,4 @@
 
 #### Specifications...
 
-* [Peridot Archive](仕様書:-Peridot-Archive)
+* [Peridot Archive](/Pctg-x8/infinitesweeper/wiki/仕様書:-Peridot-Archive)
