@@ -5,3 +5,7 @@
 
 * [for Windows](Windows向けビルド手順)
 * [for Android](Android向けビルド手順)
+
+#### Specifications...
+
+* [Peridot Archive](仕様書:-Peridot-Archive)
