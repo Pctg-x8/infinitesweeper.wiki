@@ -8,4 +8,4 @@
 
 #### Specifications...
 
-* [Peridot Archive](仕様書:-Peridot-Archive)
+* [Peridot Archive](仕様書: Peridot Archive)
