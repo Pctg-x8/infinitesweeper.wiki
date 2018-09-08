@@ -37,7 +37,7 @@ usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
 
 ## その他
 
-- 全体としてlz4, deflate(zlib)で圧縮されている場合がある(その場合はシグネチャが"parz"(lz4)か"pard"(deflate)に変化する)
+- 全体がlz4, deflate(zlib)で圧縮されている場合がある(その場合はシグネチャが"parz"(lz4)か"pard"(deflate)に変化する)
 - AssetArchive: FromAsset
 - `fn AssetArchive::get<A: FromAsset>(id: &str) -> Result<A, A::Error>`でアーカイブ内のアセットをロードできる
   - [*存在しない仕様*]`A::Error: From<IOError>`
