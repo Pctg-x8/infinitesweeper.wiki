@@ -21,19 +21,23 @@ usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
 
 ## ファイルフォーマット
 
-シグネチャはb"par "
+ファイル自体のシグネチャは`b"par "`
+
+アセットエントリがいくつか続いたあと、実際の内容が記録されるようになっています
 
 ### アセットエントリ
 
 ```rust
 #[repr(C)] pub struct AssetEntry<'f> {
-  pub id_ref: &'f str, pub byte_length: usize
+  pub id_ref: &'f str, pub byte_length: usize, pub relative_offset: usize
 }
 ```
 
+複数あるので、全体としては`[エントリ数: usize] [アセットエントリ...]`といった形をとる
+
 ## その他
 
-- 内部はZip(なので普通にLhaplusとかでzipして拡張子を変えれば使える)
+- 全体としてlz4, deflate(zlib)で圧縮されている場合がある(その場合はシグネチャが"parz"(lz4)か"pard"(deflate)に変化する)
 - AssetArchive: FromAsset
 - `fn AssetArchive::get<A: FromAsset>(id: &str) -> Result<A, A::Error>`でアーカイブ内のアセットをロードできる
   - [*存在しない仕様*]`A::Error: From<IOError>`
