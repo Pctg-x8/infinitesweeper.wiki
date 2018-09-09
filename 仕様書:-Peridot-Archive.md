@@ -4,6 +4,10 @@ zipをベースとして、いくつか簡略化を施す
 
 ## ValueRepresentation
 
+### `u64`
+
+リトルエンディアンで固定長(8byte)
+
 ### `usize`
 
 usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
@@ -29,7 +33,7 @@ usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
 
 ```rust
 #[repr(C)] pub struct AssetEntry<'f> {
-  pub id_ref: &'f str, pub byte_length: usize, pub relative_offset: usize
+  pub byte_length: u64, pub relative_offset: u64, pub id_ref: &'f str
 }
 ```
 
