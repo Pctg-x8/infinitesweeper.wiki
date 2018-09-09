@@ -50,5 +50,7 @@ usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
 - AssetArchive: FromAsset
 - `fn AssetArchive::get<A: FromAsset>(id: &str) -> Result<A, A::Error>`でアーカイブ内のアセットをロードできる
   - [*存在しない仕様*]`A::Error: From<IOError>`
-- Archiverは作る
-  - フォルダを読んでアーカイブファイルを吐く
+
+# Peridot Archiver
+
+`usage>peridot-ar [inputfile/directory] [--output outfile] [--compress (lz4/zlib/zstd11)]`
