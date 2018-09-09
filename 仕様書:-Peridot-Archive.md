@@ -41,9 +41,11 @@ usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
 
 ## その他
 
-- 全体がlz4, deflate(zlib)で圧縮されている場合がある(その場合はシグネチャが"parz"(lz4)か"pard"(deflate)に変化する)
-  - `b"parz"[展開後のサイズ: u64][圧縮済みバイト列...]`
-  - `b"pard"[展開後のサイズ: u64][圧縮済みバイト列...]`
+- 全体がlz4, deflate(zlib), zstd(-11)で圧縮されている場合がある
+  - **圧縮済みバイト列は元データのシグネチャを含まない**: 展開しても`b"par "`は先頭に現れない
+  - lz4: `b"parz"[展開後のサイズ: u64][圧縮済みバイト列...]`
+  - deflate(zlib): `b"pard"[展開後のサイズ: u64][圧縮済みバイト列...]`
+  - zstd(-11): `b"par1"[展開後のサイズ: u64][圧縮済みバイト列...]`
   - `b"par "[アセットエントリ...][アセットデータ...]`
 - AssetArchive: FromAsset
 - `fn AssetArchive::get<A: FromAsset>(id: &str) -> Result<A, A::Error>`でアーカイブ内のアセットをロードできる
