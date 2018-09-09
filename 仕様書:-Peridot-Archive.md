@@ -55,5 +55,6 @@ usizeはいわゆるVariableInt(shaderbuildで定義はしてる)を使います
 
 `usage>peridot-ar [inputfile/directory] [--output outfile] [--compress (lz4/zlib/zstd11)]`
 
-- inputfile/directoryを省略するとstdin、--outputを省略するとstdoutに出す
+- --outputを省略するとstdoutに出す
+- inputfile/directoryは省略できない
 - inputdirectoryが複数ある場合、その中身を圧縮するので中身がマージされる
